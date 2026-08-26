@@ -1,0 +1,6 @@
+{
+  "name": "Crypto Watch",
+  "description": "A modern crypto portfolio and market tracker with real-time WebSocket price updates, MVI architecture, and interactive charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
